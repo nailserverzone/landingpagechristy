@@ -114,6 +114,7 @@ const Nav = ({ T, onCta }) => (
         <a href="#why" style={navLink}>Why Christy</a>
         <a href="#book" style={navLink}>Book</a>
         <a href="/retreat.html" style={navLink}>Retreat</a>
+        <a href="https://christymarvel.com" style={navLink}>Speaking</a>
         <button onClick={onCta} style={{
           padding: "10px 18px",
           background: T.yellow, color: T.deep,
@@ -1275,6 +1276,7 @@ const Footer = ({ T }) => (
         </div>
       </div>
       <div style={{ display: "flex", gap: 24, fontSize: 13, color: T.inkSoft }}>
+        <a href="https://christymarvel.com" style={{ color: T.inkSoft, textDecoration: "none" }}>Speaking</a>
         <a href="https://christy.ziglarcoach.com/terms-conditions-1884" style={{ color: T.inkSoft, textDecoration: "none" }}>Terms &amp; Conditions</a>
         <a href="https://christy.ziglarcoach.com/privacy-policy-4224" style={{ color: T.inkSoft, textDecoration: "none" }}>Privacy Policy</a>
       </div>

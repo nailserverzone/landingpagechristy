@@ -809,6 +809,7 @@ const Footer = () => (
         <h4>Connect</h4>
         <ul>
           <li><a href="/">Coaching</a></li>
+          <li><a href="https://christymarvel.com">Speaking</a></li>
           <li><a href="#christy">About Christy</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#reserve">Contact</a></li>
