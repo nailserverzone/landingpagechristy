@@ -23,7 +23,7 @@
   // Keep them in date order. Nothing breaks if they are not — they get sorted —
   // but an ordered list is easier to read at a glance.
   const RETREAT_DATES = [
-    { start: "2026-11-13", end: "2026-11-15", status: "open" },
+    { start: "2027-03-05", end: "2027-03-07", status: "open" },
   ];
 
   const PLACE = "Lake Hamilton, Hot Springs, Arkansas";
